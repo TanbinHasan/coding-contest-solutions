@@ -1,0 +1,10 @@
+# Track only sources, docs, certificates and the VS Code build task
+*
+!*/
+!*.cpp
+!*.md
+!*.pdf
+!tasks.json
+!input.txt
+!.gitignore
+!.gitattributes

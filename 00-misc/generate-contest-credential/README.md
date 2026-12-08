@@ -1,0 +1,1 @@
+# generate-contest-credential
